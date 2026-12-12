@@ -1,0 +1,15 @@
+From: delivery-help@example.com
+
+Subject: Your parcel is on hold!
+
+Dear Customer,
+
+Your parcel could not be delivered because of an address problem.
+
+Please update your address immediately using the link below.
+
+http://example.com/update
+
+
+Thank you, Delivery Support Team
+

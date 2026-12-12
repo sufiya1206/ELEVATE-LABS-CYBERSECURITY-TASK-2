@@ -1,0 +1,18 @@
+From: support@secure-bank-example.com
+
+Subject: URGENT! Your account will be blocked!
+
+Dear Customer,
+
+We have detected unusual activity in your bank account.
+
+Your account will be suspended unless you verify your information immediately.
+
+Click here to verify your account: http://example.com/verify
+
+Failure to respond may result in account suspension.
+
+Regards, Security Support Team
+
+
+

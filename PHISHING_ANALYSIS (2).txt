@@ -1,0 +1,68 @@
+Cyber Security Internship – Task 2
+Phishing Email Analysis
+
+Objective-
+The aim of this task is to understand phishing emails and identify signs that can help us recognise fake emails.
+
+I have used two sample emails for this task and analysed them.
+
+Example 1: Fake Bank Email
+From: support@secure-bank-example.com
+
+Subject: URGENT! Your account will be blocked!
+
+Email Analysis:
+After reading this email, I noticed a few suspicious things:
+
+The sender's identity is not clear.
+The subject uses urgent and threatening language.
+The email creates fear by saying that the bank account will be blocked.
+It asks the user to verify account details through a link.
+The link needs to be checked before trusting it.
+My Observation:
+
+This email looks suspicious because it creates urgency and asks the user to verify bank details through an unverified link.
+
+Example 2: Fake Delivery Email
+From: delivery-help@example.com
+
+Subject: Your parcel is on hold!
+
+Email Analysis:
+After checking this email, I noticed:
+
+The sender's identity is not clear.
+The email says that the parcel is on hold.
+It asks the user to update their address immediately.
+The message creates urgency.
+The link should not be trusted without checking it.
+My Observation:
+
+This email looks suspicious because it creates pressure and may try to collect personal information through a fake delivery message.
+
+Email Header Analysis:
+I learned that email headers contain technical information about an email and its sender.
+
+I also learned about three important security checks:
+
+SPF checks whether the sending server is authorised.
+DKIM checks the digital signature.
+DMARC helps verify the sender's domain.
+These checks help us investigate suspicious emails.
+
+I have not checked actual email headers for these two examples because they are simulated training emails.
+
+Common Phishing Signs:
+Suspicious sender addresses.
+Urgent messages.
+Threatening language.
+Unknown links.
+Requests for personal information.
+
+Conclusion:
+Through this task, I learned how phishing emails work and how attackers use fake bank and delivery messages to trick people.
+
+I understood the importance of checking the sender's address, suspicious links and email headers.
+
+We should never share passwords, OTPs or personal details through unknown links.
+
